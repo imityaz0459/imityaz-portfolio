@@ -1,17 +1,54 @@
-First day of making portfolio..
+a
 <br>
-i wil make this portfolio in 30 days 
+V
 <br>
-because i have time and i am not in hurry so i will learn everything and apply on this.
+g
 <br>
-its 3rd day of making the portfolio
+g
 <br>
-i will make it all by my own
+n
 <br>
-it will take time but it will be better.
+b
 <br>
-i am thinking to give it a new diffrent look. dont want to make it like another common portfolio.
+A
 <br>
-now i have exam so i am just holding making this i will make it after exam.
-<br>
-after exam this will be better than many porfolios.
+h
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
