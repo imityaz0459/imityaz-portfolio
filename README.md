@@ -25,7 +25,6 @@ lets seee
 <br>
 what will happen
 <br>
-to this portfolio
 
 
 
